@@ -1,7 +1,8 @@
 # Taro
 
-Taro trains physics-informed neural networks with the DSGNAR optimiser, many
-of them to machine precision.
+Taro trains physics-informed neural networks with the DSGNAR optimiser.
+
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19408-b31b1b.svg)](https://arxiv.org/abs/2612.19408)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/mosaic-dark.webp">
@@ -11,8 +12,8 @@ of them to machine precision.
 A problem is a set of conditions on a function *u*: a differential equation,
 its initial and boundary conditions, data. A network represents *u*, and
 DSGNAR, a doubly sketched Gauss–Newton optimiser with a novel step selection procedure, trains it to satisfy them.
-The method is described in the paper *Robust and accurate physics-informed
-neural networks* (Webb and Cartis), and every solved problem is recorded at
+The method is described in the paper [*Robust and accurate physics-informed
+neural networks*](https://arxiv.org/abs/2612.19408) (Webb and Cartis), and every solved problem is recorded at
 [taro.wephy.com](https://taro.wephy.com).
 
 ## Watch it train
@@ -267,9 +268,14 @@ JAX_PLATFORMS=cpu pytest
 
 ```bibtex
 @misc{webb2026robust,
-  title  = {Robust and accurate physics-informed neural networks},
-  author = {Webb, Joseph and Cartis, Coralia},
-  year   = {2026}
+  title         = {Robust and accurate physics-informed neural networks},
+  author        = {Webb, Joseph and Cartis, Coralia},
+  year          = {2026},
+  eprint        = {2612.19408},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.19408},
+  url           = {https://arxiv.org/abs/2612.19408}
 }
 ```
 
